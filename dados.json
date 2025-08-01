@@ -1,0 +1,11 @@
+{
+    "nome": "Ana",
+    "idade": 17,
+    "email": "castilho@email.com",
+    "ativo": true,
+    "interesses": [
+        "Python",
+        "Dados",
+        "Machine Learning"
+    ]
+}
